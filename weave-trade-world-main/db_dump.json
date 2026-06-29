@@ -1,0 +1,810 @@
+{
+  "categories": [
+    {
+      "id": "24e8f3b9-7d3f-465d-a81e-9aa32ca2e620",
+      "slug": "pottery",
+      "name": "Pottery",
+      "description": "Hand-thrown terracotta and stoneware",
+      "image_url": "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=800",
+      "display_order": 0
+    },
+    {
+      "id": "e45006e4-91c3-4bf7-9fd4-27b4123728c1",
+      "slug": "handloom",
+      "name": "Handloom",
+      "description": "Authentic handwoven textiles",
+      "image_url": "https://images.unsplash.com/photo-1606312619070-d48b4c652a52?w=800",
+      "display_order": 1
+    },
+    {
+      "id": "249c27ea-e458-4cda-a4cc-a0698934b685",
+      "slug": "paintings",
+      "name": "Paintings",
+      "description": "Traditional folk and tribal paintings",
+      "image_url": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=800",
+      "display_order": 2
+    },
+    {
+      "id": "3c78ac7e-d4d0-4df0-838b-43ff849062d4",
+      "slug": "wooden-crafts",
+      "name": "Wooden Crafts",
+      "description": "Carved wooden art and decor",
+      "image_url": "https://images.unsplash.com/photo-1503602642458-232111445657?w=800",
+      "display_order": 3
+    },
+    {
+      "id": "59993ad4-e802-4d81-927e-6511173ad24b",
+      "slug": "bamboo-crafts",
+      "name": "Bamboo Crafts",
+      "description": "Eco-friendly bamboo creations",
+      "image_url": "https://images.unsplash.com/photo-1604881991720-f91add269bed?w=800",
+      "display_order": 4
+    },
+    {
+      "id": "87397bbd-0985-4f85-81ce-60211271d315",
+      "slug": "tribal-art",
+      "name": "Tribal Art",
+      "description": "Heritage tribal artwork",
+      "image_url": "https://images.unsplash.com/photo-1582738411706-bfc8e691d1c2?w=800",
+      "display_order": 5
+    },
+    {
+      "id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8",
+      "slug": "jewelry",
+      "name": "Jewelry",
+      "description": "Handcrafted ethnic jewelry",
+      "image_url": "https://images.unsplash.com/photo-1535632787350-4e68ef0ac584?w=800",
+      "display_order": 6
+    },
+    {
+      "id": "9e78820b-84cd-401f-93dd-4a04eb5cac38",
+      "slug": "home-decor",
+      "name": "Home Decor",
+      "description": "Artisanal home accents",
+      "image_url": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=800",
+      "display_order": 7
+    }
+  ],
+  "products": [
+    {
+      "id": "a34fe09d-f265-4e1c-96b6-e090a178cb33",
+      "name": "Silver Tribal Necklace",
+      "description": "Authentic handmade silver tribal necklace from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "3590bc19-a15e-46ce-a4ca-c1c78f342353",
+      "name": "Lac Bangles Set",
+      "description": "Lovingly created by skilled artisans, this lac bangles set celebrates Indian heritage craftsmanship.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "9121d938-8e66-4056-b53b-a3ccc54d9836",
+      "name": "Beaded Statement Choker",
+      "description": "Authentic handmade beaded statement choker from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "9511bebd-52e2-4991-b0a7-26b935c6272b",
+      "name": "Handcrafted Brass Anklet",
+      "description": "Lovingly created by skilled artisans, this handcrafted brass anklet celebrates Indian heritage craftsmanship.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "2b10a756-af3a-49d9-b44d-a8e0c504095e",
+      "name": "Oxidized Jhumka Earrings",
+      "description": "Authentic handmade oxidized jhumka earrings from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "7facab1b-bc70-45de-9ceb-a6942e0c0f2a",
+      "name": "Handwoven Kalamkari Stole",
+      "description": "Lovingly created by skilled artisans, this handwoven kalamkari stole celebrates Indian heritage craftsmanship.",
+      "category_id": "e45006e4-91c3-4bf7-9fd4-27b4123728c1"
+    },
+    {
+      "id": "4aa52827-8bdd-448c-8f5e-117821e616cc",
+      "name": "Venkatagiri Handloom Saree",
+      "description": "Authentic handmade venkatagiri handloom saree from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "e45006e4-91c3-4bf7-9fd4-27b4123728c1"
+    },
+    {
+      "id": "d970d6cd-c69b-420f-80db-34d747e41d5e",
+      "name": "Pochampally Silk Dupatta",
+      "description": "A beautifully crafted pochampally silk dupatta made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "e45006e4-91c3-4bf7-9fd4-27b4123728c1"
+    },
+    {
+      "id": "954a2b3d-54b9-4faf-9946-dc87bd68ccf0",
+      "name": "Mangalagiri Cotton Fabric",
+      "description": "Lovingly created by skilled artisans, this mangalagiri cotton fabric celebrates Indian heritage craftsmanship.",
+      "category_id": "e45006e4-91c3-4bf7-9fd4-27b4123728c1"
+    },
+    {
+      "id": "1925fdda-a2ca-4fe6-8479-2fb98fcad23d",
+      "name": "Pure Cotton Ikkat Saree",
+      "description": "A beautifully crafted pure cotton ikkat saree made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "e45006e4-91c3-4bf7-9fd4-27b4123728c1"
+    },
+    {
+      "id": "ce707620-3c73-43bf-913e-fd63d5787aa8",
+      "name": "Carved Rosewood Elephant",
+      "description": "Lovingly created by skilled artisans, this carved rosewood elephant celebrates Indian heritage craftsmanship.",
+      "category_id": "3c78ac7e-d4d0-4df0-838b-43ff849062d4"
+    },
+    {
+      "id": "32225f88-a8aa-48c0-9206-4d188f2c7c69",
+      "name": "Wooden Spice Box",
+      "description": "Lovingly created by skilled artisans, this wooden spice box celebrates Indian heritage craftsmanship.",
+      "category_id": "3c78ac7e-d4d0-4df0-838b-43ff849062d4"
+    },
+    {
+      "id": "54028880-0100-4dc7-8c55-75a39d2ff589",
+      "name": "Hand-Carved Wall Panel",
+      "description": "Authentic handmade hand-carved wall panel from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "3c78ac7e-d4d0-4df0-838b-43ff849062d4"
+    },
+    {
+      "id": "a68dc7c4-c8cc-4556-a571-c289a4224e7f",
+      "name": "Lacquered Wooden Bangle Box",
+      "description": "Authentic handmade lacquered wooden bangle box from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "3c78ac7e-d4d0-4df0-838b-43ff849062d4"
+    },
+    {
+      "id": "84c7dc20-7211-4fcf-87ac-a028e311d4e1",
+      "name": "Etikoppaka Wooden Toy Set",
+      "description": "Lovingly created by skilled artisans, this etikoppaka wooden toy set celebrates Indian heritage craftsmanship.",
+      "category_id": "3c78ac7e-d4d0-4df0-838b-43ff849062d4"
+    },
+    {
+      "id": "fc149857-d8c9-43e3-bad0-57be9b8b6c64",
+      "name": "Kalamkari Wall Hanging",
+      "description": "Lovingly created by skilled artisans, this kalamkari wall hanging celebrates Indian heritage craftsmanship.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "a90ade42-c70b-4867-81c2-5a55f2d1a4ff",
+      "name": "Tanjore Painting - Krishna",
+      "description": "A beautifully crafted tanjore painting - krishna made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "bd8350a8-2bd3-4aeb-be08-0c593a33fcf6",
+      "name": "Madhubani Folk Painting",
+      "description": "Lovingly created by skilled artisans, this madhubani folk painting celebrates Indian heritage craftsmanship.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "9973a7ad-2ebb-4e41-b20a-37965fff816b",
+      "name": "Cherial Scroll Painting",
+      "description": "Lovingly created by skilled artisans, this cherial scroll painting celebrates Indian heritage craftsmanship.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "45c3b501-0dbd-4c55-aa59-7bdf8697a10a",
+      "name": "Mythological Pattachitra Scroll",
+      "description": "A beautifully crafted mythological pattachitra scroll made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "16046555-99b4-4bcc-907a-635b334f76cc",
+      "name": "Etikoppaka Wooden Toy Set",
+      "description": "A beautifully crafted etikoppaka wooden toy set made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "3c78ac7e-d4d0-4df0-838b-43ff849062d4"
+    },
+    {
+      "id": "f8d9095f-5c9c-424b-a7e6-ffef6bb246c1",
+      "name": "Lacquered Wooden Bangle Box",
+      "description": "A beautifully crafted lacquered wooden bangle box made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "3c78ac7e-d4d0-4df0-838b-43ff849062d4"
+    },
+    {
+      "id": "7671e9b1-796f-48e6-b76c-b511db33b968",
+      "name": "Wooden Spice Box",
+      "description": "A beautifully crafted wooden spice box made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "3c78ac7e-d4d0-4df0-838b-43ff849062d4"
+    },
+    {
+      "id": "c300aa0d-fcad-4171-b8dc-8bd7658c9863",
+      "name": "Carved Rosewood Elephant",
+      "description": "Lovingly created by skilled artisans, this carved rosewood elephant celebrates Indian heritage craftsmanship.",
+      "category_id": "3c78ac7e-d4d0-4df0-838b-43ff849062d4"
+    },
+    {
+      "id": "f4798b7a-d820-498a-9fbf-8455368fa31e",
+      "name": "Hand-Carved Wall Panel",
+      "description": "Authentic handmade hand-carved wall panel from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "3c78ac7e-d4d0-4df0-838b-43ff849062d4"
+    },
+    {
+      "id": "3f2e64f9-eda6-42d4-9332-380fee27f6c5",
+      "name": "Beaded Statement Choker",
+      "description": "Authentic handmade beaded statement choker from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "d3372c4a-c59b-4a4b-ba7f-f033af4788e8",
+      "name": "Lac Bangles Set",
+      "description": "Authentic handmade lac bangles set from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "8fe493b5-dae2-4222-9cda-093b9b827fa8",
+      "name": "Oxidized Jhumka Earrings",
+      "description": "A beautifully crafted oxidized jhumka earrings made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "ea314df8-42dd-4ff7-a51a-653d222e1f0c",
+      "name": "Handcrafted Brass Anklet",
+      "description": "Authentic handmade handcrafted brass anklet from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "df7e4b0e-7db8-44ad-8155-c324ee50a083",
+      "name": "Silver Tribal Necklace",
+      "description": "Lovingly created by skilled artisans, this silver tribal necklace celebrates Indian heritage craftsmanship.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "331c8ac9-66a9-4a81-80e1-cb76665afd0e",
+      "name": "Eco Bamboo Cutlery Set",
+      "description": "Authentic handmade eco bamboo cutlery set from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "59993ad4-e802-4d81-927e-6511173ad24b"
+    },
+    {
+      "id": "28657822-2834-4579-b31a-fc0f19b1d869",
+      "name": "Bamboo Picnic Tray",
+      "description": "Authentic handmade bamboo picnic tray from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "59993ad4-e802-4d81-927e-6511173ad24b"
+    },
+    {
+      "id": "5179c9c3-f391-4711-927b-ea1a4dc29527",
+      "name": "Woven Bamboo Lamp",
+      "description": "A beautifully crafted woven bamboo lamp made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "59993ad4-e802-4d81-927e-6511173ad24b"
+    },
+    {
+      "id": "305a4e9b-b4fa-4ad6-8139-894c6fb9e2d2",
+      "name": "Bamboo Wall Organizer",
+      "description": "A beautifully crafted bamboo wall organizer made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "59993ad4-e802-4d81-927e-6511173ad24b"
+    },
+    {
+      "id": "b36d6168-a4ed-4c6b-984b-6d6b99ae07ce",
+      "name": "Bamboo Storage Basket",
+      "description": "Authentic handmade bamboo storage basket from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "59993ad4-e802-4d81-927e-6511173ad24b"
+    },
+    {
+      "id": "83cfefe6-f987-4422-bd28-67ededa7f4e4",
+      "name": "Handcrafted Brass Anklet",
+      "description": "Authentic handmade handcrafted brass anklet from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "6fc99677-4925-42ea-9ce9-5342fb7bd01a",
+      "name": "Lac Bangles Set",
+      "description": "Authentic handmade lac bangles set from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "a34aa4c4-4750-4a79-9a93-cbca2174c286",
+      "name": "Oxidized Jhumka Earrings",
+      "description": "A beautifully crafted oxidized jhumka earrings made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "8a32f44d-9ce1-4eef-ba0f-18aa352ca272",
+      "name": "Beaded Statement Choker",
+      "description": "Authentic handmade beaded statement choker from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "0aa30902-0943-4483-a486-2498409e939d",
+      "name": "Silver Tribal Necklace",
+      "description": "A beautifully crafted silver tribal necklace made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "48a6a6a0-4c27-4c96-a0f7-d2cb1ab07e22",
+      "name": "Gond Tribal Painting",
+      "description": "Authentic handmade gond tribal painting from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "87397bbd-0985-4f85-81ce-60211271d315"
+    },
+    {
+      "id": "6a7378e7-c443-44c2-ae5d-4168eb9001f1",
+      "name": "Warli Canvas Art",
+      "description": "Authentic handmade warli canvas art from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "87397bbd-0985-4f85-81ce-60211271d315"
+    },
+    {
+      "id": "1d9141d2-2683-4e62-b1d8-02da890d7f10",
+      "name": "Dhokra Brass Figurine",
+      "description": "A beautifully crafted dhokra brass figurine made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "87397bbd-0985-4f85-81ce-60211271d315"
+    },
+    {
+      "id": "35f96870-187b-4230-9e8d-4ae3116028c0",
+      "name": "Bastar Iron Sculpture",
+      "description": "Lovingly created by skilled artisans, this bastar iron sculpture celebrates Indian heritage craftsmanship.",
+      "category_id": "87397bbd-0985-4f85-81ce-60211271d315"
+    },
+    {
+      "id": "51ae6895-b70a-4b02-a626-160fefb43e59",
+      "name": "Tribal Mask Wall Decor",
+      "description": "Lovingly created by skilled artisans, this tribal mask wall decor celebrates Indian heritage craftsmanship.",
+      "category_id": "87397bbd-0985-4f85-81ce-60211271d315"
+    },
+    {
+      "id": "ca0989b7-0e20-441a-8b37-1dcd6b6c287f",
+      "name": "Bamboo Wall Organizer",
+      "description": "A beautifully crafted bamboo wall organizer made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "59993ad4-e802-4d81-927e-6511173ad24b"
+    },
+    {
+      "id": "979528da-b486-4bea-a03b-8b01227212e0",
+      "name": "Woven Bamboo Lamp",
+      "description": "Authentic handmade woven bamboo lamp from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "59993ad4-e802-4d81-927e-6511173ad24b"
+    },
+    {
+      "id": "94206d34-0adb-4cbf-b72e-96b35e421030",
+      "name": "Bamboo Storage Basket",
+      "description": "Lovingly created by skilled artisans, this bamboo storage basket celebrates Indian heritage craftsmanship.",
+      "category_id": "59993ad4-e802-4d81-927e-6511173ad24b"
+    },
+    {
+      "id": "4c10e8fe-5d8d-4b30-b7a1-32eac2a457c9",
+      "name": "Eco Bamboo Cutlery Set",
+      "description": "Authentic handmade eco bamboo cutlery set from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "59993ad4-e802-4d81-927e-6511173ad24b"
+    },
+    {
+      "id": "40979676-9e37-437e-aeb7-601cf8606e80",
+      "name": "Bamboo Picnic Tray",
+      "description": "Authentic handmade bamboo picnic tray from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "59993ad4-e802-4d81-927e-6511173ad24b"
+    },
+    {
+      "id": "8aa02c83-fa0f-4ea7-a473-864b165183ef",
+      "name": "Oxidized Jhumka Earrings",
+      "description": "A beautifully crafted oxidized jhumka earrings made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "0371a6f1-70c0-4faf-9b18-5932a766d188",
+      "name": "Beaded Statement Choker",
+      "description": "Lovingly created by skilled artisans, this beaded statement choker celebrates Indian heritage craftsmanship.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "836aee00-2de2-468e-baa1-eb4c01c11d32",
+      "name": "Silver Tribal Necklace",
+      "description": "Authentic handmade silver tribal necklace from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "b4243a8f-ffcc-4aa9-b41d-5922731bcf27",
+      "name": "Handcrafted Brass Anklet",
+      "description": "Lovingly created by skilled artisans, this handcrafted brass anklet celebrates Indian heritage craftsmanship.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "6b3a4a82-b43b-450e-9ddf-58254e9c0e12",
+      "name": "Lac Bangles Set",
+      "description": "A beautifully crafted lac bangles set made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "9e518a50-d559-4a12-bbaa-b6abf2e14ec9",
+      "name": "Bamboo Picnic Tray",
+      "description": "Lovingly created by skilled artisans, this bamboo picnic tray celebrates Indian heritage craftsmanship.",
+      "category_id": "59993ad4-e802-4d81-927e-6511173ad24b"
+    },
+    {
+      "id": "7654d235-3594-49ad-9d61-8245efd8264f",
+      "name": "Eco Bamboo Cutlery Set",
+      "description": "A beautifully crafted eco bamboo cutlery set made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "59993ad4-e802-4d81-927e-6511173ad24b"
+    },
+    {
+      "id": "ee7d6c18-c58b-4c50-b9f5-c744e9f2c5e4",
+      "name": "Woven Bamboo Lamp",
+      "description": "A beautifully crafted woven bamboo lamp made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "59993ad4-e802-4d81-927e-6511173ad24b"
+    },
+    {
+      "id": "3bb4d054-e08b-4f4e-852c-d0478abfb1b1",
+      "name": "Bamboo Wall Organizer",
+      "description": "Lovingly created by skilled artisans, this bamboo wall organizer celebrates Indian heritage craftsmanship.",
+      "category_id": "59993ad4-e802-4d81-927e-6511173ad24b"
+    },
+    {
+      "id": "2c876139-28fe-407c-9d84-b489deae0658",
+      "name": "Bamboo Storage Basket",
+      "description": "A beautifully crafted bamboo storage basket made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "59993ad4-e802-4d81-927e-6511173ad24b"
+    },
+    {
+      "id": "bb7e8d29-ea24-4c02-ab10-83319eebc40c",
+      "name": "Brass Tea Light Holder",
+      "description": "Lovingly created by skilled artisans, this brass tea light holder celebrates Indian heritage craftsmanship.",
+      "category_id": "9e78820b-84cd-401f-93dd-4a04eb5cac38"
+    },
+    {
+      "id": "580fe7c8-c215-44ef-99b7-181811d9d589",
+      "name": "Hand-Embroidered Cushion Cover",
+      "description": "Authentic handmade hand-embroidered cushion cover from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "9e78820b-84cd-401f-93dd-4a04eb5cac38"
+    },
+    {
+      "id": "7b8073ac-a787-49b5-add4-05aeb208f624",
+      "name": "Hand-Painted Ceramic Planter",
+      "description": "A beautifully crafted hand-painted ceramic planter made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "9e78820b-84cd-401f-93dd-4a04eb5cac38"
+    },
+    {
+      "id": "1e63fe5e-d4e1-4ab1-85f2-d0908c739a39",
+      "name": "Macrame Wall Hanging",
+      "description": "Lovingly created by skilled artisans, this macrame wall hanging celebrates Indian heritage craftsmanship.",
+      "category_id": "9e78820b-84cd-401f-93dd-4a04eb5cac38"
+    },
+    {
+      "id": "0ba5b5e4-1a9c-4fdc-a391-6011c5fd37d1",
+      "name": "Jute Floor Rug",
+      "description": "A beautifully crafted jute floor rug made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "9e78820b-84cd-401f-93dd-4a04eb5cac38"
+    },
+    {
+      "id": "5e1424b9-b627-48ee-a931-50f1a573144e",
+      "name": "Beaded Statement Choker",
+      "description": "Authentic handmade beaded statement choker from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "38a2db3e-b84f-416b-b6a7-cc469f2a09f0",
+      "name": "Lac Bangles Set",
+      "description": "Authentic handmade lac bangles set from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "c325e4a2-e79b-41e8-ab40-4b3752c91d42",
+      "name": "Handcrafted Brass Anklet",
+      "description": "A beautifully crafted handcrafted brass anklet made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "689bb891-ec41-427d-ad7e-4cf9f7e29ead",
+      "name": "Oxidized Jhumka Earrings",
+      "description": "A beautifully crafted oxidized jhumka earrings made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "cc37589d-0400-41b1-9cd3-823dbb7d257c",
+      "name": "Silver Tribal Necklace",
+      "description": "Authentic handmade silver tribal necklace from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "7a08a0e1-5937-411c-9809-cc35348e2449",
+      "name": "Madhubani Folk Painting",
+      "description": "Lovingly created by skilled artisans, this madhubani folk painting celebrates Indian heritage craftsmanship.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "c054e056-e97d-4ca3-a6e3-510c16f74859",
+      "name": "Tanjore Painting - Krishna",
+      "description": "Authentic handmade tanjore painting - krishna from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "1f65ce78-ad8c-4a3d-8c52-28a18832f82b",
+      "name": "Kalamkari Wall Hanging",
+      "description": "Lovingly created by skilled artisans, this kalamkari wall hanging celebrates Indian heritage craftsmanship.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "0739cfd4-e748-4c58-812b-e118e1cba1cd",
+      "name": "Mythological Pattachitra Scroll",
+      "description": "Authentic handmade mythological pattachitra scroll from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "3351e577-8d90-4e0b-abc8-01b7946daa57",
+      "name": "Cherial Scroll Painting",
+      "description": "Authentic handmade cherial scroll painting from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "cfa0e5b9-6c12-4cf9-ad23-e156272bb1d7",
+      "name": "Mythological Pattachitra Scroll",
+      "description": "Lovingly created by skilled artisans, this mythological pattachitra scroll celebrates Indian heritage craftsmanship.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "1c76aa8f-9c62-4991-8887-b39ce33b6907",
+      "name": "Madhubani Folk Painting",
+      "description": "A beautifully crafted madhubani folk painting made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "27af9b7a-be56-462a-9e84-35b5b8f7da17",
+      "name": "Kalamkari Wall Hanging",
+      "description": "Lovingly created by skilled artisans, this kalamkari wall hanging celebrates Indian heritage craftsmanship.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "d391f9c1-b1ea-4fba-bae1-a98cc53fea99",
+      "name": "Cherial Scroll Painting",
+      "description": "A beautifully crafted cherial scroll painting made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "771dc074-cb73-4f23-95df-05844ecaf19c",
+      "name": "Tanjore Painting - Krishna",
+      "description": "Authentic handmade tanjore painting - krishna from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "99d02f02-07fd-4722-9105-2edd6d1cd5b0",
+      "name": "Beaded Statement Choker",
+      "description": "Authentic handmade beaded statement choker from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "919e44cb-f54e-420d-9682-de570de9346f",
+      "name": "Lac Bangles Set",
+      "description": "Authentic handmade lac bangles set from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "b54522da-61d5-4d46-83df-1092ff85f19b",
+      "name": "Oxidized Jhumka Earrings",
+      "description": "Lovingly created by skilled artisans, this oxidized jhumka earrings celebrates Indian heritage craftsmanship.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "fa300b61-438c-4117-9987-9bf1190b84dc",
+      "name": "Silver Tribal Necklace",
+      "description": "Lovingly created by skilled artisans, this silver tribal necklace celebrates Indian heritage craftsmanship.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "d6bc0fe8-0618-47f4-b660-c176ccead13a",
+      "name": "Handcrafted Brass Anklet",
+      "description": "A beautifully crafted handcrafted brass anklet made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "2fbd6b0e-b102-462d-a2a2-3989da30d9a8"
+    },
+    {
+      "id": "2fa107c5-0333-4b54-9865-9e0b1347a143",
+      "name": "Cherial Scroll Painting",
+      "description": "A beautifully crafted cherial scroll painting made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "b8327a2f-df79-4502-b779-6bc45fc5a7a4",
+      "name": "Madhubani Folk Painting",
+      "description": "A beautifully crafted madhubani folk painting made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "94e727c5-d99e-4976-a7f7-0e2ed9b952a1",
+      "name": "Mythological Pattachitra Scroll",
+      "description": "Lovingly created by skilled artisans, this mythological pattachitra scroll celebrates Indian heritage craftsmanship.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "2af9117f-1cdc-4aa0-9b98-4874f16756db",
+      "name": "Kalamkari Wall Hanging",
+      "description": "Authentic handmade kalamkari wall hanging from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "7fdcf343-3492-4dc8-a753-f1e59cf14210",
+      "name": "Tanjore Painting - Krishna",
+      "description": "Authentic handmade tanjore painting - krishna from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "249c27ea-e458-4cda-a4cc-a0698934b685"
+    },
+    {
+      "id": "7f706598-4f13-490a-a325-cb4cba384150",
+      "name": "Gond Tribal Painting",
+      "description": "A beautifully crafted gond tribal painting made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "87397bbd-0985-4f85-81ce-60211271d315"
+    },
+    {
+      "id": "5faf0474-00a0-476f-ad64-8e9bf0b72d69",
+      "name": "Tribal Mask Wall Decor",
+      "description": "Authentic handmade tribal mask wall decor from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "87397bbd-0985-4f85-81ce-60211271d315"
+    },
+    {
+      "id": "be78ecbe-a30f-4d00-b5b4-282e6a631995",
+      "name": "Dhokra Brass Figurine",
+      "description": "Lovingly created by skilled artisans, this dhokra brass figurine celebrates Indian heritage craftsmanship.",
+      "category_id": "87397bbd-0985-4f85-81ce-60211271d315"
+    },
+    {
+      "id": "d7b1067a-6fa1-493a-abb8-ef503bb5ee9c",
+      "name": "Bastar Iron Sculpture",
+      "description": "A beautifully crafted bastar iron sculpture made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "87397bbd-0985-4f85-81ce-60211271d315"
+    },
+    {
+      "id": "c7bdb67d-c4d6-4e3b-9e0e-76719cd7552b",
+      "name": "Warli Canvas Art",
+      "description": "Lovingly created by skilled artisans, this warli canvas art celebrates Indian heritage craftsmanship.",
+      "category_id": "87397bbd-0985-4f85-81ce-60211271d315"
+    },
+    {
+      "id": "6f3bbcfc-d707-4cc5-8830-6efc5c201f46",
+      "name": "Bastar Iron Sculpture",
+      "description": "Lovingly created by skilled artisans, this bastar iron sculpture celebrates Indian heritage craftsmanship.",
+      "category_id": "87397bbd-0985-4f85-81ce-60211271d315"
+    },
+    {
+      "id": "c5ddef2a-2b77-438c-84cb-24d89ae7baa5",
+      "name": "Dhokra Brass Figurine",
+      "description": "Authentic handmade dhokra brass figurine from rural Andhra Pradesh. Perfect for gifting or adorning your home.",
+      "category_id": "87397bbd-0985-4f85-81ce-60211271d315"
+    },
+    {
+      "id": "f3e2f7ca-0c8c-4553-884d-83806bf90d0b",
+      "name": "Warli Canvas Art",
+      "description": "A beautifully crafted warli canvas art made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "87397bbd-0985-4f85-81ce-60211271d315"
+    },
+    {
+      "id": "f9999884-fc54-450e-be7e-5d2683376318",
+      "name": "Tribal Mask Wall Decor",
+      "description": "A beautifully crafted tribal mask wall decor made using traditional techniques. Each piece is unique, carrying the soul of its maker.",
+      "category_id": "87397bbd-0985-4f85-81ce-60211271d315"
+    },
+    {
+      "id": "94aac595-1a16-498a-b836-805edaa5cdb9",
+      "name": "Gond Tribal Painting",
+      "description": "Lovingly created by skilled artisans, this gond tribal painting celebrates Indian heritage craftsmanship.",
+      "category_id": "87397bbd-0985-4f85-81ce-60211271d315"
+    },
+    {
+      "id": "e8b3086b-3a87-4bd4-a66a-22e58534cb25",
+      "name": "Paper Cuts Heart Shape",
+      "description": "*Can be available in more then 10 colours  \n*Between 2-3 days order will be ready \n*A set contains 20 pieces",
+      "category_id": "9e78820b-84cd-401f-93dd-4a04eb5cac38"
+    }
+  ],
+  "artisans": [
+    {
+      "id": "0ad30a04-9ed1-45b9-bc8d-721fd3de26ff",
+      "shop_name": "Kavya Crafts",
+      "craft_specialty": "Jewelry",
+      "district": "Palnadu"
+    },
+    {
+      "id": "2d932699-b411-4728-9570-112e2ceee850",
+      "shop_name": "Sridevi Mitti",
+      "craft_specialty": "Handloom",
+      "district": "Vizianagaram"
+    },
+    {
+      "id": "d9ffc484-d128-4d26-a914-339ffce687b2",
+      "shop_name": "Indira Workshop",
+      "craft_specialty": "Wooden Crafts",
+      "district": "Annamayya"
+    },
+    {
+      "id": "7e52f4ea-35a7-4686-b457-bc62672038f2",
+      "shop_name": "Ramesh Heritage",
+      "craft_specialty": "Paintings",
+      "district": "Kakinada"
+    },
+    {
+      "id": "83a5fcd1-1a2c-453a-b8ae-04c585e18eba",
+      "shop_name": "Venkat Vasthra",
+      "craft_specialty": "Wooden Crafts",
+      "district": "Palnadu"
+    },
+    {
+      "id": "feadb488-e692-4d79-9a36-0263a500bbb3",
+      "shop_name": "Sridevi Vasthra",
+      "craft_specialty": "Jewelry",
+      "district": "Annamayya"
+    },
+    {
+      "id": "e142af65-b86b-4c51-ad2f-1fd3ec7f3a5e",
+      "shop_name": "Kiran Studio",
+      "craft_specialty": "Bamboo Crafts",
+      "district": "Tirupati"
+    },
+    {
+      "id": "cbd9054d-fb17-401c-b6e5-4fbb05a93538",
+      "shop_name": "Anand Hastha",
+      "craft_specialty": "Jewelry",
+      "district": "Kakinada"
+    },
+    {
+      "id": "481d1bd7-0bec-480d-ac2e-c955c43e2e17",
+      "shop_name": "Sita Vasthra",
+      "craft_specialty": "Tribal Art",
+      "district": "Kurnool"
+    },
+    {
+      "id": "bef8ef58-87cf-4820-ae5b-964917a9643c",
+      "shop_name": "Sita Karigari",
+      "craft_specialty": "Bamboo Crafts",
+      "district": "Vizianagaram"
+    },
+    {
+      "id": "e7de7eaa-c3f2-4e3e-b5d1-a0c1d6cb02da",
+      "shop_name": "Anitha Vasthra",
+      "craft_specialty": "Jewelry",
+      "district": "Nandyal"
+    },
+    {
+      "id": "20def12c-f1ad-4182-8a08-b4d8337dc889",
+      "shop_name": "Ramesh Hastha",
+      "craft_specialty": "Bamboo Crafts",
+      "district": "Krishna"
+    },
+    {
+      "id": "3de39b34-d450-4eb0-a9bc-738ed4f9746b",
+      "shop_name": "Sita Mitti",
+      "craft_specialty": "Home Decor",
+      "district": "Guntur"
+    },
+    {
+      "id": "9646e7b9-2c1b-4c6a-943a-2695935240b9",
+      "shop_name": "Naresh Sampradayam",
+      "craft_specialty": "Jewelry",
+      "district": "Vizianagaram"
+    },
+    {
+      "id": "bb2b1d08-0aa2-4fd0-bb76-b633daec6ed2",
+      "shop_name": "Lakshmi Heritage",
+      "craft_specialty": "Paintings",
+      "district": "Anakapalle"
+    },
+    {
+      "id": "b0380877-4326-4c34-a451-4ef0aaef8c88",
+      "shop_name": "Indira Studio",
+      "craft_specialty": "Paintings",
+      "district": "Alluri Sitharama Raju"
+    },
+    {
+      "id": "4df04629-1f75-467a-ada3-ff67685a2a4a",
+      "shop_name": "Mohan Mitti",
+      "craft_specialty": "Jewelry",
+      "district": "Srikakulam"
+    },
+    {
+      "id": "acb0dd6d-7548-4825-965a-2fa94f667e5e",
+      "shop_name": "Sridevi Kala",
+      "craft_specialty": "Paintings",
+      "district": "Sri Sathya Sai"
+    },
+    {
+      "id": "54b077fd-5aae-43ec-975b-f7ee6d7d1137",
+      "shop_name": "Mohan Workshop",
+      "craft_specialty": "Tribal Art",
+      "district": "Vizianagaram"
+    },
+    {
+      "id": "d1e85a3b-bfbc-40e3-ab4a-2d3d9c6c1cbe",
+      "shop_name": "Rajesh Karigari",
+      "craft_specialty": "Tribal Art",
+      "district": "Srikakulam"
+    },
+    {
+      "id": "63ea47da-f869-4da0-a518-95cd8204bcd6",
+      "shop_name": "vinay",
+      "craft_specialty": "pottery",
+      "district": "Anakapalle"
+    },
+    {
+      "id": "e2c294d5-2ba3-4d54-a16e-0a3f125aaf6a",
+      "shop_name": "Zarah's Crafts",
+      "craft_specialty": "Crafts",
+      "district": "Visakhapatnam"
+    }
+  ]
+}
